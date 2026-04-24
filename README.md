@@ -15,7 +15,7 @@ Based in Munich, and spend most of my time optimising Microsoft 365 environments
 - Wrangling team changes across M365 without breaking things
 - Rebuilding SharePoint structures that made sense in 2024
 - Writing docs future-me won't complain about
-- - And basically everything else that comes up
+- And basically everything else that comes up
 
 ### Elsewhere
 LinkedIn [https://www.linkedin.com/in/rena-mueller-2b80a2ba/]
